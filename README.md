@@ -133,15 +133,8 @@ I then used “strings WKSTN-2961.raw | grep schtasks” to find potential sched
 
 <img width="1100" height="235" alt="image" src="https://github.com/user-attachments/assets/c0bbd520-a715-4dc6-8f7b-11f833da9621" />
 
-## Original Source
-
-https://medium.com/@shamarisaac.se/thm-boogeyman-2-writeup-850ba4c508e0
-
 ## Attribution
-
-A huge credit to Shamar Isaac for creating the
-original documentation featured in this repository!
-
-I have completed this learning path myself and am
-sharing these materials here as evidence of my course
-completion and to track my personal learning journey.
+A huge credit to Shamar Isaac for creating the original documentation featured in this repository!
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading 
